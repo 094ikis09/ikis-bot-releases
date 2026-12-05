@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">Ikis.bot</title>
+  <desc id="desc">Twitch · OBS Studio · Windows x64</desc>
+  <defs>
+    <linearGradient id="base" x2="1" y2=".18" gradientUnits="objectBoundingBox">
+      <stop stop-color="#100f10"/>
+      <stop offset=".53" stop-color="#1b1515"/>
+      <stop offset="1" stop-color="#211617"/>
+    </linearGradient>
+    <radialGradient id="corona" cx="50%" cy="50%" r="50%">
+      <stop offset=".41" stop-color="#201516" stop-opacity="0"/>
+      <stop offset=".56" stop-color="#bc4724" stop-opacity=".55"/>
+      <stop offset=".584" stop-color="#ffab65" stop-opacity=".95"/>
+      <stop offset=".607" stop-color="#ff7634" stop-opacity=".55"/>
+      <stop offset=".69" stop-color="#c24a26" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#8c2d1c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shadow" x1=".1" y1="1" x2=".88" y2=".12">
+      <stop stop-color="#361d1b"/>
+      <stop offset=".35" stop-color="#1c1618"/>
+      <stop offset="1" stop-color="#100f12"/>
+    </linearGradient>
+    <linearGradient id="rim" x1=".04" y1=".72" x2=".92" y2=".24">
+      <stop stop-color="#ffcea0"/>
+      <stop offset=".16" stop-color="#fff2cd"/>
+      <stop offset=".47" stop-color="#f98b4b"/>
+      <stop offset="1" stop-color="#943b2b"/>
+    </linearGradient>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".8" fill="#f8b68f" opacity=".34"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop offset=".16" stop-color="black"/>
+      <stop offset=".61" stop-color="#bbb"/>
+      <stop offset="1" stop-color="#666"/>
+    </linearGradient>
+    <mask id="dot-mask"><rect width="1280" height="320" fill="url(#fade)"/></mask>
+  </defs>
+  <rect width="1280" height="320" fill="url(#base)"/>
+  <rect width="1280" height="320" fill="url(#dots)" mask="url(#dot-mask)"/>
+  <g transform="translate(1004 166)">
+    <circle r="366" fill="url(#corona)"/>
+    <g fill="none" stroke="#ffab79">
+      <circle r="253" opacity=".16"/>
+      <circle r="280" opacity=".24" stroke-dasharray="1 7"/>
+      <circle r="310" opacity=".12"/>
+    </g>
+    <circle r="213" fill="url(#shadow)" stroke="url(#rim)" stroke-width="4"/>
+    <circle r="208" fill="none" stroke="url(#rim)" stroke-width=".8" opacity=".4"/>
+  </g>
+  <g font-family="'Segoe UI', system-ui, sans-serif">
+    <text x="78" y="186" font-size="118" font-weight="600" letter-spacing="-6" fill="#fff2e4">Ikis<tspan fill="#fc9a61">.bot</tspan></text>
+    <text x="84" y="237" font-size="26" fill="#dfcfc3">Twitch<tspan fill="#a76b4e">   /   </tspan>OBS Studio<tspan fill="#a76b4e">   /   </tspan>Windows x64</text>
+  </g>
+</svg>
